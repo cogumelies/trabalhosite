@@ -14,14 +14,16 @@ header {
     width: 100px;
 }
 
+nav {
+    margin-bottom: 40px;
+}
+
 nav a {
     color: #ffe8d6;
     text-decoration: none;
-    margin: 10px;
-}
-
-nav a:visited {
-    color: #ffe8d6;
+    margin: 0 12px;
+    font-size: 18px;
+    transition: 0.3s;
 }
 
 nav a:hover {
@@ -154,6 +156,7 @@ footer {
     margin-top: 20px;
     font-size: 36px;
 }
+
 .titulo-produtos {
     background: #5c3a2e;
     color: white;
@@ -172,4 +175,55 @@ footer {
 .titulo-produtos p {
     color: #ffe8d6;
     font-size: 20px;
+}
+
+
+@media(max-width:900px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-texto h1 {
+        font-size: 50px;
+    }
+
+    .titulo-header h1 {
+        font-size: 48px;
+    }
+
+    .hero-texto p,
+    .titulo-header p {
+        font-size: 19px;
+    }
+
+    .beneficios h2,
+    .cta h2 {
+        font-size: 34px;
+    }
+
+}
+
+@media(max-width:500px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 16px;
+    }
+
+    .hero-texto h1,
+    .titulo-header h1 {
+        font-size: 38px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .hero-botoes {
+        justify-content: center;
+    }
+
 }

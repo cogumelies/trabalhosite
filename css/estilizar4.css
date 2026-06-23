@@ -1,5 +1,10 @@
-body {
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
     font-family: "Playfair Display", serif;
     background: #fff3e6;
     color: #3b1f1f;
@@ -26,7 +31,7 @@ nav a:hover {
     color: #ffd6e0;
 }
 
-/* TÍTULO */
+
 h1 {
     text-align: center;
     margin-top: 40px;
@@ -87,20 +92,53 @@ input[type="submit"]:hover {
     background: #3d241b;
 }
 
-@media(max-width: 600px) {
 
-    h1 {
-        font-size: 32px;
-        padding: 0 10px;
+@media(max-width:900px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
     }
 
-    form {
-        padding: 25px;
+    .hero-texto h1 {
+        font-size: 50px;
     }
+
+    .titulo-header h1 {
+        font-size: 48px;
+    }
+
+    .hero-texto p,
+    .titulo-header p {
+        font-size: 19px;
+    }
+
+    .beneficios h2,
+    .cta h2 {
+        font-size: 34px;
+    }
+
+}
+
+@media(max-width:500px) {
 
     nav a {
         display: inline-block;
         margin: 8px;
+        font-size: 16px;
+    }
+
+    .hero-texto h1,
+    .titulo-header h1 {
+        font-size: 38px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .hero-botoes {
+        justify-content: center;
     }
 
 }
